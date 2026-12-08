@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="700" viewBox="0 0 1120 700" font-family="Inter, Arial, Helvetica, sans-serif">
+  <title>WF-G04-01 — Painel de Setores e Leitos Críticos</title>
+  <rect x="0" y="0" width="1120" height="700" fill="#F8F9FA"/>
+  <rect x="16" y="16" width="1088" height="668" fill="#FFFFFF" stroke="#222222" stroke-width="2"/>
+  <rect x="16" y="16" width="1088" height="56" fill="#EAECEF" stroke="#222222" stroke-width="2"/>
+  <text x="26" y="49" font-size="15" font-weight="bold" fill="#111111" text-anchor="start">
+    <tspan x="26" dy="0">WF-G04-01 · SAPH-Clin | Painel de Leitos Críticos (EquipeReceptora / MedicoRegulador)</tspan>
+  </text>
+  <rect x="880" y="28" width="206" height="32" fill="#FFFFFF" stroke="#555555" stroke-width="1" rx="4" ry="4"/>
+  <text x="983" y="47" font-size="11" font-weight="normal" fill="#111111" text-anchor="middle">
+    <tspan x="983" dy="0">Perfil: EquipeReceptora (EQ-01)</tspan>
+  </text>
+  <rect x="32" y="86" width="210" height="36" fill="#222222" stroke="#222222" stroke-width="1" rx="4" ry="4"/>
+  <text x="137" y="108" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+    <tspan x="137" dy="0">[*] Sala Vermelha (6 leitos)</tspan>
+  </text>
+  <rect x="252" y="86" width="200" height="36" fill="#F4F5F7" stroke="#666666" stroke-width="1" rx="4" ry="4"/>
+  <text x="352" y="108" font-size="12" font-weight="normal" fill="#111111" text-anchor="middle">
+    <tspan x="352" dy="0">[ ] Observação (8 leitos)</tspan>
+  </text>
+  <rect x="470" y="86" width="270" height="36" fill="#FFFFFF" stroke="#888888" stroke-width="1" rx="4" ry="4"/>
+  <text x="605" y="107" font-size="11" font-weight="normal" fill="#111111" text-anchor="middle">
+    <tspan x="605" dy="0">Filtro estado: [ Todos v ]   [ Atualizar ]</tspan>
+  </text>
+  <rect x="32" y="134" width="710" height="44" fill="#F4F5F7" stroke="#888888" stroke-width="1"/>
+  <text x="42" y="159" font-size="11" font-weight="bold" fill="#111111" text-anchor="start">
+    <tspan x="42" dy="0">Resumo Sala Vermelha:   Vago: 2   |   Reservado: 1   |   Ocupado: 1   |   Em Higienização: 1   |   Bloqueado: 1   |   Ocupação: 20%</tspan>
+  </text>
+  <rect x="32" y="190" width="710" height="444" fill="#FFFFFF" stroke="#888888" stroke-width="1" stroke-dasharray="6,4"/>
+  <text x="42" y="210" font-size="12" font-weight="bold" fill="#111111" text-anchor="start">
+    <tspan x="42" dy="0">Grade de Leitos — Sala Vermelha (UC-G04-01 · RN-06: estado explícito por leito)</tspan>
+  </text>
+  <rect x="48" y="224" width="216" height="184" fill="#FFFFFF" stroke="#444444" stroke-width="1" rx="4" ry="4"/>
+  <rect x="48" y="224" width="216" height="30" fill="#FFF7E6" stroke="#B26A00" stroke-width="1"/>
+  <text x="156" y="242" font-size="11" font-weight="bold" fill="#B26A00" text-anchor="middle">
+    <tspan x="156" dy="0">SV-01  —  RESERVADO</tspan>
+  </text>
+  <text x="60" y="275" font-size="11" font-weight="normal" fill="#111111" text-anchor="start">
+    <tspan x="60" dy="0">Chamado: CH-2026-001</tspan>
+    <tspan x="60" dy="15">Prioridade: VERMELHO</tspan>
+    <tspan x="60" dy="15">Expira em: 14:28 (12 min)</tspan>
+  </text>
+  <rect x="60" y="370" width="192" height="28" fill="#EAECEF" stroke="#333333" stroke-width="1" rx="4" ry="4"/>
+  <text x="156" y="387" font-size="11" font-weight="bold" fill="#111111" text-anchor="middle">
+    <tspan x="156" dy="0">[ Abrir Reserva / Aceite ]</tspan>
+  </text>
+  <rect x="279" y="224" width="216" height="184" fill="#FFFFFF" stroke="#444444" stroke-width="1" rx="4" ry="4"/>
+  <rect x="279" y="224" width="216" height="30" fill="#EDF7ED" stroke="#1E6B2E" stroke-width="1"/>
+  <text x="387" y="242" font-size="11" font-weight="bold" fill="#1E6B2E" text-anchor="middle">
+    <tspan x="387" dy="0">SV-02  —  VAGO</tspan>
+  </text>
+  <text x="291" y="275" font-size="11" font-weight="normal" fill="#111111" text-anchor="start">
+    <tspan x="291" dy="0">Disponível há 40 min</tspan>
+    <tspan x="291" dy="15">Sem reserva ativa</tspan>
+    <tspan x="291" dy="15">Pronto para C3</tspan>
+  </text>
+  <rect x="291" y="370" width="192" height="28" fill="#EAECEF" stroke="#333333" stroke-width="1" rx="4" ry="4"/>
+  <text x="387" y="387" font-size="11" font-weight="bold" fill="#111111" text-anchor="middle">
+    <tspan x="387" dy="0">[ Bloquear Leito ]</tspan>
+  </text>
+  <rect x="510" y="224" width="216" height="184" fill="#FFFFFF" stroke="#444444" stroke-width="1" rx="4" ry="4"/>
+  <rect x="510" y="224" width="216" height="30" fill="#E8F0FE" stroke="#1A4D8F" stroke-width="1"/>
+  <text x="618" y="242" font-size="11" font-weight="bold" fill="#1A4D8F" text-anchor="middle">
+    <tspan x="618" dy="0">SV-03  —  OCUPADO</tspan>
+  </text>
+  <text x="522" y="275" font-size="11" font-weight="normal" fill="#111111" text-anchor="start">
+    <tspan x="522" dy="0">Aceite: 13:45 (EQ-01)</tspan>
+    <tspan x="522" dy="15">Chamado: CH-2026-004</tspan>
+    <tspan x="522" dy="15">Paciente em atendimento</tspan>
+  </text>
+  <rect x="522" y="370" width="192" height="28" fill="#EAECEF" stroke="#333333" stroke-width="1" rx="4" ry="4"/>
+  <text x="618" y="387" font-size="11" font-weight="bold" fill="#111111" text-anchor="middle">
+    <tspan x="618" dy="0">[ Liberar p/ Higienização ]</tspan>
+  </text>
+  <rect x="48" y="424" width="216" height="184" fill="#FFFFFF" stroke="#444444" stroke-width="1" rx="4" ry="4"/>
+  <rect x="48" y="424" width="216" height="30" fill="#F3E8FD" stroke="#5E2B97" stroke-width="1"/>
+  <text x="156" y="442" font-size="11" font-weight="bold" fill="#5E2B97" text-anchor="middle">
+    <tspan x="156" dy="0">SV-04  —  EM_HIGIENIZACAO</tspan>
+  </text>
+  <text x="60" y="475" font-size="11" font-weight="normal" fill="#111111" text-anchor="start">
+    <tspan x="60" dy="0">Iniciada: 14:05 (EQ-02)</tspan>
+    <tspan x="60" dy="15">Indisponível (RN-06)</tspan>
+    <tspan x="60" dy="15">Aguardando parecer</tspan>
+  </text>
+  <rect x="60" y="570" width="192" height="28" fill="#EAECEF" stroke="#333333" stroke-width="1" rx="4" ry="4"/>
+  <text x="156" y="587" font-size="11" font-weight="bold" fill="#111111" text-anchor="middle">
+    <tspan x="156" dy="0">[ Registrar Higienização ]</tspan>
+  </text>
+  <rect x="279" y="424" width="216" height="184" fill="#FFFFFF" stroke="#444444" stroke-width="1" rx="4" ry="4"/>
+  <rect x="279" y="424" width="216" height="30" fill="#FDECEA" stroke="#A61C1C" stroke-width="1"/>
+  <text x="387" y="442" font-size="11" font-weight="bold" fill="#A61C1C" text-anchor="middle">
+    <tspan x="387" dy="0">SV-05  —  BLOQUEADO</tspan>
+  </text>
+  <text x="291" y="475" font-size="11" font-weight="normal" fill="#111111" text-anchor="start">
+    <tspan x="291" dy="0">Motivo: RISCO_SANITARIO</tspan>
+    <tspan x="291" dy="15">Por: EQ-02 às 13:50</tspan>
+    <tspan x="291" dy="15">Indisponível (RN-06)</tspan>
+  </text>
+  <rect x="291" y="570" width="192" height="28" fill="#EAECEF" stroke="#333333" stroke-width="1" rx="4" ry="4"/>
+  <text x="387" y="587" font-size="11" font-weight="bold" fill="#111111" text-anchor="middle">
+    <tspan x="387" dy="0">[ Desbloquear Leito ]</tspan>
+  </text>
+  <rect x="510" y="424" width="216" height="184" fill="#FFFFFF" stroke="#444444" stroke-width="1" rx="4" ry="4"/>
+  <rect x="510" y="424" width="216" height="30" fill="#EDF7ED" stroke="#1E6B2E" stroke-width="1"/>
+  <text x="618" y="442" font-size="11" font-weight="bold" fill="#1E6B2E" text-anchor="middle">
+    <tspan x="618" dy="0">SV-06  —  VAGO</tspan>
+  </text>
+  <text x="522" y="475" font-size="11" font-weight="normal" fill="#111111" text-anchor="start">
+    <tspan x="522" dy="0">Disponível há 10 min</tspan>
+    <tspan x="522" dy="15">Sem reserva ativa</tspan>
+    <tspan x="522" dy="15">Pronto para C3</tspan>
+  </text>
+  <rect x="522" y="570" width="192" height="28" fill="#EAECEF" stroke="#333333" stroke-width="1" rx="4" ry="4"/>
+  <text x="618" y="587" font-size="11" font-weight="bold" fill="#111111" text-anchor="middle">
+    <tspan x="618" dy="0">[ Bloquear Leito ]</tspan>
+  </text>
+  <rect x="758" y="86" width="330" height="548" fill="#FAFAFA" stroke="#333333" stroke-width="1"/>
+  <text x="768" y="106" font-size="12" font-weight="bold" fill="#111111" text-anchor="start">
+    <tspan x="768" dy="0">Alertas de Transferência (RF-G04-06)</tspan>
+    <tspan x="768" dy="16">Minimização LGPD (RNF-G04-06)</tspan>
+  </text>
+  <rect x="772" y="142" width="302" height="170" fill="#FFFFFF" stroke="#B26A00" stroke-width="2" rx="4" ry="4"/>
+  <rect x="772" y="142" width="302" height="28" fill="#A61C1C" stroke="#A61C1C" stroke-width="1"/>
+  <text x="923" y="159" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+    <tspan x="923" dy="0">ALERTA PENDENTE · PRIORIDADE VERMELHO</tspan>
+  </text>
+  <text x="782" y="187" font-size="11" font-weight="normal" fill="#111111" text-anchor="start">
+    <tspan x="782" dy="0">Chamado: CH-2026-001</tspan>
+    <tspan x="782" dy="15">Setor: Sala Vermelha · Leito: SV-01</tspan>
+    <tspan x="782" dy="15">Emitido: 14:10 · Expira: 14:28</tspan>
+    <tspan x="782" dy="15">(0 dados clínicos/pessoais extras)</tspan>
+  </text>
+  <rect x="782" y="272" width="134" height="28" fill="#EAECEF" stroke="#333333" stroke-width="1" rx="4" ry="4"/>
+  <text x="849" y="289" font-size="10" font-weight="bold" fill="#111111" text-anchor="middle">
+    <tspan x="849" dy="0">[ Confirmar Ciência ]</tspan>
+  </text>
+  <rect x="924" y="272" width="134" height="28" fill="#222222" stroke="#222222" stroke-width="1" rx="4" ry="4"/>
+  <text x="991" y="289" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+    <tspan x="991" dy="0">[ Abrir Aceite ]</tspan>
+  </text>
+  <rect x="772" y="330" width="302" height="118" fill="#F4F5F7" stroke="#888888" stroke-width="1" stroke-dasharray="6,4"/>
+  <text x="782" y="347" font-size="11" font-weight="normal" fill="#111111" text-anchor="start">
+    <tspan x="782" dy="0">Sem outros alertas ativos no setor.</tspan>
+    <tspan x="782" dy="15"></tspan>
+    <tspan x="782" dy="15">Regras de usabilidade (RNF-G04-07):</tspan>
+    <tspan x="782" dy="15">• Visão completa do setor em tela única</tspan>
+    <tspan x="782" dy="15">• ≤ 2 interações até qualquer ação de leito</tspan>
+  </text>
+  <rect x="772" y="466" width="302" height="150" fill="#FFFFFF" stroke="#888888" stroke-width="1"/>
+  <text x="782" y="481" font-size="11" font-weight="normal" fill="#111111" text-anchor="start">
+    <tspan x="782" dy="0">Legenda de Estados (estados-leito.puml)</tspan>
+    <tspan x="782" dy="15">• VAGO: elegível para reserva (C3)</tspan>
+    <tspan x="782" dy="15">• RESERVADO: aguardando viatura</tspan>
+    <tspan x="782" dy="15">• OCUPADO: paciente admitido</tspan>
+    <tspan x="782" dy="15">• EM_HIGIENIZACAO: indisponível (RN-06)</tspan>
+    <tspan x="782" dy="15">• BLOQUEADO: indisponível com motivo</tspan>
+  </text>
+  <rect x="32" y="644" width="1056" height="28" fill="#F4F5F7" stroke="#CCCCCC" stroke-width="1"/>
+  <text x="42" y="661" font-size="10" font-weight="normal" fill="#444444" text-anchor="start">
+    <tspan x="42" dy="0">Rodapé: Fila de eventos C5 (G6) ativa em modo assíncrono (ADR-G04-02) · Última sincronização: 14:16:02 UTC</tspan>
+  </text>
+</svg>

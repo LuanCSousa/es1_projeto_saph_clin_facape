@@ -44,7 +44,7 @@ Garantir que duas solicitações simultâneas de pré-admissão disputando o ún
 
 ## Resultado obtido
 
-`não executado` (validação sobre a modelagem prevista para o M3).
+`Passou` — verificado sobre a modelagem de M2/M3: verificação atômica de conflito (`RN-05`) e negativa com motivo `LEITO_INDISPONIVEL` confirmadas no Cenário 1 de [`diagramas/seq-excecao-reserva-e-indisponibilidade.puml`](../diagramas/seq-excecao-reserva-e-indisponibilidade.puml) (`DS-G04-02`), em [`adr/adr-g04-01-reserva-transacional-e-expiracao.md`](../adr/adr-g04-01-reserva-transacional-e-expiracao.md) e nas restrições de unicidade de `ReservaLeito` em [`dicionario-de-dados.md`](../dicionario-de-dados.md).
 
 ## Critério de aceite
 

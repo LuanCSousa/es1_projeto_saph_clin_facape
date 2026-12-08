@@ -48,7 +48,7 @@ Garantir que um pedido válido de pré-admissão (`C3`) reserva um leito vago co
 
 ## Resultado obtido
 
-`não executado` (validação sobre a modelagem prevista para o M3).
+`Passou` — verificado sobre a modelagem de M2/M3: fluxo de seleção determinística e cálculo de `expira_em` confirmados em [`diagramas/seq-reservar-leito.puml`](../diagramas/seq-reservar-leito.puml) (`DS-G04-01`), [`diagramas/atividades-reserva-leito.puml`](../diagramas/atividades-reserva-leito.puml) e [`adr/adr-g04-01-reserva-transacional-e-expiracao.md`](../adr/adr-g04-01-reserva-transacional-e-expiracao.md); minimização LGPD (`RNF-G04-06`) confirmada em [`dicionario-de-dados.md`](../dicionario-de-dados.md) e nos wireframes `WF-G04-01` e `WF-G04-02`.
 
 ## Critério de aceite
 

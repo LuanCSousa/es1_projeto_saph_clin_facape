@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="620" viewBox="0 0 920 620" font-family="Inter, Arial, Helvetica, sans-serif">
+  <title>WF-G04-02 — Detalhe de Reserva e Ocupação</title>
+  <rect x="0" y="0" width="920" height="620" fill="#F8F9FA"/>
+  <rect x="16" y="16" width="888" height="588" fill="#FFFFFF" stroke="#222222" stroke-width="2"/>
+  <rect x="16" y="16" width="888" height="54" fill="#EAECEF" stroke="#222222" stroke-width="2"/>
+  <text x="26" y="47" font-size="14" font-weight="bold" fill="#111111" text-anchor="start">
+    <tspan x="26" dy="0">WF-G04-02 · Detalhe de Reserva Ativa, Aceite na Porta e Cancelamento (UC-G04-05 / UC-G04-06)</tspan>
+  </text>
+  <rect x="36" y="84" width="848" height="30" fill="#F4F5F7" stroke="#CCCCCC" stroke-width="1"/>
+  <text x="46" y="102" font-size="11" font-weight="normal" fill="#111111" text-anchor="start">
+    <tspan x="46" dy="0">Painel de Leitos &gt; Sala Vermelha &gt; Leito SV-01 (1 clique a partir do painel — RNF-G04-07)</tspan>
+  </text>
+  <rect x="36" y="128" width="430" height="320" fill="#FFFFFF" stroke="#444444" stroke-width="1"/>
+  <text x="46" y="148" font-size="13" font-weight="bold" fill="#111111" text-anchor="start">
+    <tspan x="46" dy="0">Dados da Reserva Ativa (Somente Leitura)</tspan>
+  </text>
+  <rect x="52" y="168" width="398" height="34" fill="#FDECEA" stroke="#A61C1C" stroke-width="1"/>
+  <text x="62" y="188" font-size="11" font-weight="bold" fill="#A61C1C" text-anchor="start">
+    <tspan x="62" dy="0">Prioridade Manchester (G1):  [ VERMELHO ]  (não editável)</tspan>
+  </text>
+  <rect x="52" y="212" width="398" height="146" fill="#FAFAFA" stroke="#BBBBBB" stroke-width="1"/>
+  <text x="62" y="229" font-size="11" font-weight="normal" fill="#111111" text-anchor="start">
+    <tspan x="62" dy="0">Reserva ID:        RES-2026-001 (estado: ATIVA)</tspan>
+    <tspan x="62" dy="15">Leito / Setor:     SV-01 · Sala Vermelha</tspan>
+    <tspan x="62" dy="15">Chamado ID (G1):   CH-2026-001</tspan>
+    <tspan x="62" dy="15">Prontuário (G3):   PR-2026-001</tspan>
+    <tspan x="62" dy="15">Criada em:         14:10:00 UTC</tspan>
+    <tspan x="62" dy="15">Expira em:         14:28:00 UTC  (ETA 8 min + margem 10 min)</tspan>
+  </text>
+  <rect x="52" y="370" width="398" height="62" fill="#F4F5F7" stroke="#888888" stroke-width="1" stroke-dasharray="6,4"/>
+  <text x="62" y="385" font-size="10" font-weight="normal" fill="#111111" text-anchor="start">
+    <tspan x="62" dy="0">Conformidade LGPD (RNF-G04-06):</tspan>
+    <tspan x="62" dy="13">Nenhum dado pessoal (nome/CPF) ou clínico do paciente é armazenado</tspan>
+    <tspan x="62" dy="13">ou exibido neste módulo; referência apenas por chamado_id/prontuario_id.</tspan>
+  </text>
+  <rect x="486" y="128" width="398" height="186" fill="#FFFFFF" stroke="#1E6B2E" stroke-width="2"/>
+  <text x="496" y="148" font-size="13" font-weight="bold" fill="#1E6B2E" text-anchor="start">
+    <tspan x="496" dy="0">1. Aceite do Paciente na Porta (UC-G04-05)</tspan>
+  </text>
+  <rect x="502" y="166" width="366" height="46" fill="#FFF7E6" stroke="#B26A00" stroke-width="1"/>
+  <text x="512" y="181" font-size="11" font-weight="normal" fill="#111111" text-anchor="start">
+    <tspan x="512" dy="0">AlertaTransferencia: PENDENTE</tspan>
+    <tspan x="512" dy="15">[x] EquipeReceptora ciente da chegada (EQ-01)</tspan>
+  </text>
+  <rect x="502" y="224" width="366" height="36" fill="#1E6B2E" stroke="#1E6B2E" stroke-width="1" rx="4" ry="4"/>
+  <text x="685" y="246" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+    <tspan x="685" dy="0">[ CONFIRMAR CHEGADA E OCUPAR LEITO ]</tspan>
+  </text>
+  <text x="504" y="281" font-size="10" font-weight="normal" fill="#444444" text-anchor="start">
+    <tspan x="504" dy="0">Efeito: Leito RESERVADO -&gt; OCUPADO · Reserva CONCLUIDA · Evento C5</tspan>
+  </text>
+  <rect x="486" y="330" width="398" height="198" fill="#FFFFFF" stroke="#A61C1C" stroke-width="1"/>
+  <text x="496" y="350" font-size="13" font-weight="bold" fill="#A61C1C" text-anchor="start">
+    <tspan x="496" dy="0">2. Cancelamento de Reserva (UC-G04-06)</tspan>
+  </text>
+  <text x="504" y="379" font-size="11" font-weight="bold" fill="#111111" text-anchor="start">
+    <tspan x="504" dy="0">Motivo obrigatório do cancelamento:</tspan>
+  </text>
+  <rect x="502" y="396" width="366" height="54" fill="#FAFAFA" stroke="#666666" stroke-width="1" rx="4" ry="4"/>
+  <text x="510" y="411" font-size="11" font-weight="normal" fill="#555555" text-anchor="start">
+    <tspan x="510" dy="0">[ Ex.: Desvio de viatura para outra unidade / óbito no trajeto ]</tspan>
+  </text>
+  <rect x="502" y="462" width="200" height="34" fill="#FDECEA" stroke="#A61C1C" stroke-width="1" rx="4" ry="4"/>
+  <text x="602" y="482" font-size="11" font-weight="bold" fill="#A61C1C" text-anchor="middle">
+    <tspan x="602" dy="0">[ Cancelar Reserva ]</tspan>
+  </text>
+  <rect x="714" y="462" width="154" height="34" fill="#EAECEF" stroke="#444444" stroke-width="1" rx="4" ry="4"/>
+  <text x="791" y="482" font-size="11" font-weight="normal" fill="#111111" text-anchor="middle">
+    <tspan x="791" dy="0">[ Voltar ao Painel ]</tspan>
+  </text>
+  <text x="504" y="511" font-size="10" font-weight="normal" fill="#444444" text-anchor="start">
+    <tspan x="504" dy="0">Efeito: Reserva CANCELADA · Leito VAGO · Notifica G3 · Evento C5</tspan>
+  </text>
+  <rect x="36" y="464" width="430" height="64" fill="#FFF7E6" stroke="#B26A00" stroke-width="1" stroke-dasharray="6,4"/>
+  <text x="46" y="479" font-size="10" font-weight="normal" fill="#111111" text-anchor="start">
+    <tspan x="46" dy="0">Tratamento de Exceção (UC-G04-05 / UC-G04-07):</tspan>
+    <tspan x="46" dy="13">Se a reserva já estiver EXPIRADA ou CANCELADA, o botão de aceite é</tspan>
+    <tspan x="46" dy="13">desabilitado e o sistema oferece nova consulta de disponibilidade.</tspan>
+  </text>
+  <rect x="36" y="550" width="848" height="34" fill="#F4F5F7" stroke="#CCCCCC" stroke-width="1"/>
+  <text x="46" y="570" font-size="10" font-weight="normal" fill="#444444" text-anchor="start">
+    <tspan x="46" dy="0">Auditoria (RNF-G04-05): Usuário autenticado obrigatório (EquipeReceptora / MedicoRegulador); cada ação grava responsavel_id e hora UTC.</tspan>
+  </text>
+</svg>
