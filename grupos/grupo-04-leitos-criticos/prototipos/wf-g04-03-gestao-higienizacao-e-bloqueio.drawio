@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="SAPH-Clin-G04">
+  <diagram id="wf-g04-03" name="WF-G04-03 — Gestão de Higienização e Bloqueio">
+    <mxGraphModel dx="980" dy="620" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="980" pageHeight="620">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=2;fontSize=12;fontColor=#111111;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="16" y="16" width="948" height="588" as="geometry"/>
+        </mxCell>
+        <mxCell id="3" value="WF-G04-03 · Gestão de Higienização Pós-Alta e Bloqueio / Desbloqueio de Leito (UC-G04-08, 09, 10)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAECEF;strokeColor=#222222;strokeWidth=2;fontSize=14;fontColor=#111111;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=8;spacingTop=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="16" y="16" width="948" height="54" as="geometry"/>
+        </mxCell>
+        <mxCell id="4" value="A. Ciclo de Liberação e Higienização (UC-G04-08)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#5E2B97;strokeWidth=2;fontSize=13;fontColor=#5E2B97;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="36" y="88" width="444" height="452" as="geometry"/>
+        </mxCell>
+        <mxCell id="5" value="Leito selecionado: SV-04 · Sala Vermelha&lt;br&gt;Estado atual: EM_HIGIENIZACAO (iniciada às 14:05 por EQ-02)&lt;br&gt;Regra RN-06: leito permanece fora da disponibilidade até aprovação." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F3E8FD;strokeColor=#5E2B97;strokeWidth=1;fontSize=11;fontColor=#111111;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="54" y="128" width="408" height="66" as="geometry"/>
+        </mxCell>
+        <mxCell id="6" value="Parecer da Higienização (EquipeReceptora — ADR-G04-03):" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;strokeWidth=1;fontSize=11;fontColor=#111111;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="54" y="210" width="408" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="7" value="(o) APROVADA (-&gt; VAGO)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF7ED;strokeColor=#1E6B2E;strokeWidth=1;fontSize=11;fontColor=#1E6B2E;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=8;spacingTop=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="54" y="238" width="196" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="8" value="( ) REPROVADA (-&gt; BLOQUEADO)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDECEA;strokeColor=#A61C1C;strokeWidth=1;fontSize=11;fontColor=#A61C1C;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=8;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="266" y="238" width="196" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="9" value="Observação (obrigatória se REPROVADA):" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;strokeWidth=1;fontSize=11;fontColor=#111111;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="54" y="288" width="408" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="10" value="[ Ex.: Descontaminação concluída conforme protocolo / ou motivo da&lt;br&gt;  reprovação sanitária para abertura automática de bloqueio ]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#666666;strokeWidth=1;fontSize=11;fontColor=#555555;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="54" y="314" width="408" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="11" value="[ Concluir Registro de Higienização ]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#5E2B97;strokeColor=#5E2B97;strokeWidth=1;fontSize=11;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=8;spacingTop=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="54" y="402" width="240" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="12" value="Transições esperadas (estados-leito.puml):&lt;br&gt;• APROVADA: EM_HIGIENIZACAO -&gt; VAGO + evento LEITO_LIBERADO (G6)&lt;br&gt;• REPROVADA: EM_HIGIENIZACAO -&gt; BLOQUEADO (aciona UC-G04-09)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F5F7;strokeColor=#888888;strokeWidth=1;fontSize=10;fontColor=#111111;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="54" y="454" width="408" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="13" value="B. Bloqueio e Desbloqueio de Leito (UC-G04-09 / UC-G04-10)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A61C1C;strokeWidth=2;fontSize=13;fontColor=#A61C1C;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="88" width="444" height="452" as="geometry"/>
+        </mxCell>
+        <mxCell id="14" value="Leito selecionado: SV-01 · Sala Vermelha · Estado atual: RESERVADO&lt;br&gt;Restrição E1: leitos em estado OCUPADO não podem ser bloqueados." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#666666;strokeWidth=1;fontSize=11;fontColor=#111111;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="518" y="128" width="408" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="15" value="AVISO (ADR-G04-03): Este leito possui reserva ativa (CH-2026-001).&lt;br&gt;Ao confirmar o bloqueio, a reserva será CANCELADA (LEITO_BLOQUEADO)&lt;br&gt;e o G3 / MedicoRegulador será notificado (sem realocação silenciosa)." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF7E6;strokeColor=#B26A00;strokeWidth=2;fontSize=10;fontColor=#8A4B00;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="518" y="192" width="408" height="66" as="geometry"/>
+        </mxCell>
+        <mxCell id="16" value="Motivo obrigatório (lista parametrizável — RNF-G04-08):" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;strokeWidth=1;fontSize=11;fontColor=#111111;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="518" y="270" width="408" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="17" value="[ RISCO_SANITARIO   v ]   (MANUTENCAO | FALTA_EQUIPAMENTO | OUTRO)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=1;fontSize=10;fontColor=#111111;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=8;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="518" y="296" width="408" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="18" value="[ Descrição complementar — obrigatória quando motivo = OUTRO ]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#666666;strokeWidth=1;fontSize=10;fontColor=#555555;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="518" y="340" width="408" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="19" value="[ Confirmar Bloqueio ]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#A61C1C;strokeColor=#A61C1C;strokeWidth=1;fontSize=11;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=8;spacingTop=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="518" y="402" width="196" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="20" value="[ Desbloquear (UC-10) ]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAECEF;strokeColor=#333333;strokeWidth=1;fontSize=11;fontColor=#111111;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=8;spacingTop=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="730" y="402" width="196" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="21" value="Regra de Desbloqueio (UC-G04-10 / A2):&lt;br&gt;• Se estado_origem era EM_HIGIENIZACAO -&gt; retorna a EM_HIGIENIZACAO&lt;br&gt;• Se estado_origem era VAGO ou RESERVADO (cancelada) -&gt; retorna a VAGO" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F5F7;strokeColor=#888888;strokeWidth=1;fontSize=10;fontColor=#111111;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="518" y="454" width="408" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="22" value="Segurança (RNF-G04-05): Operações restritas a EquipeReceptora autenticada; tentativas sem permissão geram evento C5 NEGADO ao G6." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F5F7;strokeColor=#CCCCCC;strokeWidth=1;fontSize=10;fontColor=#444444;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=8;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="36" y="556" width="908" height="34" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
